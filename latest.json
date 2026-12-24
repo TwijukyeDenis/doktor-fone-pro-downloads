@@ -1,0 +1,11 @@
+{
+  "version": "0.12.0",
+  "notes": "Free updates from inside the app.",
+  "pub_date": "2026-12-24T14:46:42Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/TwijukyeDenis/doktor-fone-pro-downloads/releases/download/v0.12.0/Doktor-fone-PRO_0.12.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTU9QckJBNXUwWCswRTZNa3NxbWlMRHVPLzIrREh3QlFVZStYdE1NMVhLcllsN25aeURFNDBjK202REo3dE9oUFdXZTVOVFdYVXZJa1djTmhuN0p1KzJKaEZNY1p0a0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIzNjAxCWZpbGU6RG9rdG9yIGZvbmUgUFJPXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCis5NUZZZmk5YkRKcy92QXAzU2Evc2ZHWXBxT0wvb3h0QkxoeC9CY1dDNVhjMnMzQ0JZckp1dUZyVkRrSFFxUkVlZ2ZPSUpVc0dOVUQwSWNLUUI4aUNnPT0K"
+    }
+  }
+}
